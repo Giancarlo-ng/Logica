@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=PruebasVar3
+comment0.text=\r\n\ Clase\ para\ el\ ejercicio\ nro\ 1.\r\n\ \r\n\ @author\ Giancarlo\ nu\u00F1ez\r\n\ @version\ 01/09/2025\r\n
+comment1.params=
+comment1.target=void\ setPropiedades()
+comment1.text=\r\n\ Este\ metodo\ establece\ el\ valor\r\n\ a\ las\ propiedades\ del\ objeto\r\n
+comment2.params=
+comment2.target=void\ mostrarPropiedades()
+numComments=3
